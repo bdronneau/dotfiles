@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 
-# minio-client (mc) shell completion. `mc` acts as its own completion provider
-# via `complete -C`, so no completion file is generated.
-if command -v mc > /dev/null 2>&1; then
-  complete -C "$(command -v mc)" mc
+# minio-client from the pgsty/mc community fork (upstream minio/mc is archived).
+# Binary is `mcli`; `mc` is kept as an alias. `mcli` acts as its own completion
+# provider via `complete -C`, so no completion file is generated.
+if command -v mcli > /dev/null 2>&1; then
+  alias mc="mcli"
+  complete -C "$(command -v mcli)" mcli mc
 fi
