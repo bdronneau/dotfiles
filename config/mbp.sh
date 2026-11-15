@@ -12,6 +12,7 @@ export DOTFILES_GCLOUD=false
 export DOTFILES_GH=true
 export DOTFILES_GOLANG=true
 export DOTFILES_GPG=true
+export DOTFILES_GRPCURL=true
 export DOTFILES_HELM=true
 export DOTFILES_JQ=true
 export DOTFILES_JUST=true
