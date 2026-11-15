@@ -43,3 +43,6 @@ fi
 
 unset -f set_locale
 unset -f source_all
+
+# uv
+export PATH="/Users/bdronneau/.local/bin:$PATH"
