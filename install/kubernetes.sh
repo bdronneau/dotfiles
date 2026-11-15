@@ -42,6 +42,8 @@ install() {
   local CRD_WIZARD_VERSION_TAG="v0.1.4"
   # renovate: datasource=github-releases depName=int128/kubelogin
   local KUBELOGIN_VERSION_TAG="v1.36.4"
+  # renovate: datasource=github-releases depName=minio/directpv
+  local DIRECTPV_VERSION_TAG="v4.0.12"
 
   local OS
   OS=$(uname -s | tr '[:upper:]' '[:lower:]')
@@ -172,5 +174,13 @@ install() {
     rm -rf "${KUBELOGIN_TMP}"
 
     ln -snf "${HOME}/opt/kubectl/kubectl-oidc_login-${KUBELOGIN_VERSION_TAG}" "${HOME}/opt/bin/kubectl-oidc_login"
+  fi
+
+  if [[ ! -f "${HOME}/opt/kubectl/kubectl-directpv-${DIRECTPV_VERSION_TAG}" ]]; then
+    local DIRECTPV_RELEASE="https://github.com/minio/directpv/releases/download/${DIRECTPV_VERSION_TAG}"
+
+    download "${DIRECTPV_RELEASE}/kubectl-directpv_${DIRECTPV_VERSION_TAG/v/}_${OS}_${ARCH}" "${HOME}/opt/kubectl/kubectl-directpv-${DIRECTPV_VERSION_TAG}" "${DIRECTPV_RELEASE}/directpv_${DIRECTPV_VERSION_TAG/v/}_checksums.txt"
+    chmod u+x "${HOME}/opt/kubectl/kubectl-directpv-${DIRECTPV_VERSION_TAG}"
+    ln -snf "${HOME}/opt/kubectl/kubectl-directpv-${DIRECTPV_VERSION_TAG}" "${HOME}/opt/bin/kubectl-directpv"
   fi
 }
