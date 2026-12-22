@@ -27,7 +27,7 @@ install() {
   # renovate: datasource=github-tags depName=davidB/kubectl-view-allocations
   local KUBECTL_ALLOCATIONS_VERSION="1.0.0"
   # renovate: datasource=github-releases depName=ahmetb/kubectx
-  local KUBETOOLS_VERSION="v0.9.5"
+  local KUBETOOLS_VERSION="v0.11.0"
   # renovate: datasource=github-releases depName=vibioh/kmux
   local KUBEMUX_VERSION="v0.14.3"
   # renovate: datasource=github-releases depName=FairwindsOps/pluto
