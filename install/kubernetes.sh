@@ -41,7 +41,7 @@ install() {
   # renovenate: datasource=github-releases depName=pehlicd/crd-wizard
   local CRD_WIZARD_VERSION_TAG="v0.1.4"
   # renovate: datasource=github-releases depName=int128/kubelogin
-  local KUBELOGIN_VERSION_TAG="v1.36.4"
+  local KUBELOGIN_VERSION_TAG="v1.36.5"
   # renovate: datasource=github-releases depName=minio/directpv
   local DIRECTPV_VERSION_TAG="v4.0.12"
 
