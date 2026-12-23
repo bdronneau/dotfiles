@@ -37,7 +37,7 @@ install() {
 
   # Granted (assume / assumego)
   # renovate: datasource=github-releases depName=common-fate/granted
-  local GRANTED_VERSION_TAG="v0.39.0"
+  local GRANTED_VERSION_TAG="v0.40.0"
   local GRANTED_VERSION="${GRANTED_VERSION_TAG/v/}"
   if [[ ! -f "${HOME}/opt/granted/granted_${GRANTED_VERSION}/granted" ]]; then
     # GitHub tarballs are named linux_x86_64 / linux_arm64
