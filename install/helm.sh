@@ -12,7 +12,7 @@ clean() {
 
 install() {
   # renovate: datasource=github-tags depName=helm/helm
-  local HELM_VERSION="v4.0.4"
+  local HELM_VERSION="v4.3.3"
   # renovate: datasource=github-tags depName=hayorov/helm-gcs
   local HELM_PLUGIN_GCS_VERSION="0.6.3"
 
