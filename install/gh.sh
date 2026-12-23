@@ -18,7 +18,7 @@ clean() {
 
 install() {
   # renovate: datasource=github-tags depName=cli/cli
-  local APP_VERSION_TAG="v2.102.0"
+  local APP_VERSION_TAG="v2.108.0"
   local APP_VERSION="${APP_VERSION_TAG/v/}"
   local APP_BIN_VERSION_PATH="${APP_BASE_PATH}/${APP_BIN_NAME}_${APP_VERSION}"
   local RELEASE_URL="https://github.com/cli/cli/releases/download/${APP_VERSION_TAG}"
